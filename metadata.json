@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "Your World. Your Language. Your Intelligence. A multilingual, multimodal AI assistant for general inquiry, study, language mastery, coding, document analysis, and image intelligence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
